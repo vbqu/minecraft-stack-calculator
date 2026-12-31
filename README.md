@@ -1,8 +1,8 @@
-# StackPort
+# Minecraft Stack Calculator · StackPort
 
 **Turn a Minecraft material list into stacks, spare items and storage slots.**
 
-[Download ZIP](https://github.com/vbqu/StackPort/archive/refs/heads/main.zip) · by [vbqu](https://github.com/vbqu) · [MIT](LICENSE)
+[Download ZIP](https://github.com/vbqu/minecraft-stack-calculator/archive/refs/heads/main.zip) · by [vbqu](https://github.com/vbqu) · [MIT](LICENSE)
 
 ![StackPort with the built-in example](preview.png)
 
